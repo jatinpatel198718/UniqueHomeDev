@@ -1,0 +1,78 @@
+<h2>User CRUD</h2>
+
+<form (ngSubmit)="saveUser()">
+
+  <input type="text"
+         name="userName"
+         [(ngModel)]="user.userName"
+         placeholder="User Name">
+
+  <input type="text"
+         name="password"
+         [(ngModel)]="user.password"
+         placeholder="Password">
+
+  <input type="Email"
+         name="email"
+         [(ngModel)]="user.email"
+         placeholder="Email">
+
+  <input type="text"
+         name="countryCode"
+         [(ngModel)]="user.countryCode"
+         placeholder="CountryCode">
+
+  <input type="text"
+         name="MobileNo"
+         [(ngModel)]="user.mobileNo"
+         placeholder="MobileNo">
+
+  <input type="text"
+         name="roleId"
+         [(ngModel)]="user.roleId"
+         placeholder="roleId"> 
+
+  <button type="submit">
+    {{ isEdit ? 'Update' : 'Save' }}
+  </button>
+
+</form>
+
+<hr>
+
+<table border="1">
+
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Phone</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let user of users">    
+
+      <td>{{user.userId}}</td>
+      <td>{{user.userName}}</td>
+      <td>{{user.email}}</td>
+      <td>{{user.mobileNo}}</td>
+
+      <td>
+        <button (click)="editUser(user)">
+          Edit
+        </button>
+
+        <button (click)="deleteUser(user.userId!)">
+          Delete
+        </button>
+      </td>
+
+    </tr>
+
+  </tbody>
+
+</table>

@@ -1,0 +1,5 @@
+C:\Users\Jatin\source\repos\UniqueHomes.Infrastructure\obj\Debug\net8.0\UniqueHomes.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Jatin\source\repos\UniqueHomes.Infrastructure\obj\Debug\net8.0\UniqueHomes.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jatin\source\repos\UniqueHomes.Infrastructure\obj\Debug\net8.0\UniqueHomes.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Jatin\source\repos\UniqueHomes.Infrastructure\obj\Debug\net8.0\UniqueHomes.Infrastructure.AssemblyInfo.cs
+C:\Users\Jatin\source\repos\UniqueHomes.Infrastructure\obj\Debug\net8.0\UniqueHomes.Infrastructure.csproj.CoreCompileInputs.cache

@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "dgSpecHash": "utYukKOaW9A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jatin\\source\\repos\\UniqueHomes.Infrastructure\\UniqueHomes.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.authentication\\2.3.12\\microsoft.aspnetcore.authentication.2.3.12.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.authentication.abstractions\\2.3.10\\microsoft.aspnetcore.authentication.abstractions.2.3.10.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.authentication.cookies\\2.3.13\\microsoft.aspnetcore.authentication.cookies.2.3.13.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.authentication.core\\2.3.11\\microsoft.aspnetcore.authentication.core.2.3.11.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\2.3.10\\microsoft.aspnetcore.cryptography.internal.2.3.10.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.cryptography.keyderivation\\2.3.0\\microsoft.aspnetcore.cryptography.keyderivation.2.3.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.dataprotection\\2.3.11\\microsoft.aspnetcore.dataprotection.2.3.11.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.dataprotection.abstractions\\2.3.10\\microsoft.aspnetcore.dataprotection.abstractions.2.3.10.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.hosting.abstractions\\2.3.13\\microsoft.aspnetcore.hosting.abstractions.2.3.13.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.hosting.server.abstractions\\2.3.12\\microsoft.aspnetcore.hosting.server.abstractions.2.3.12.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.http\\2.3.11\\microsoft.aspnetcore.http.2.3.11.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.3.12\\microsoft.aspnetcore.http.abstractions.2.3.12.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.http.extensions\\2.3.11\\microsoft.aspnetcore.http.extensions.2.3.11.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.3.11\\microsoft.aspnetcore.http.features.2.3.11.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.identity\\2.3.14\\microsoft.aspnetcore.identity.2.3.14.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.aspnetcore.webutilities\\2.3.10\\microsoft.aspnetcore.webutilities.2.3.10.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.entityframeworkcore\\11.0.0\\microsoft.entityframeworkcore.11.0.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\11.0.0\\microsoft.entityframeworkcore.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\11.0.0\\microsoft.entityframeworkcore.analyzers.11.0.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.extensions.caching.memory\\11.0.0\\microsoft.extensions.caching.memory.11.0.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0\\microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.extensions.identity.core\\2.3.13\\microsoft.extensions.identity.core.2.3.13.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.extensions.logging\\11.0.0\\microsoft.extensions.logging.11.0.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.extensions.objectpool\\8.0.11\\microsoft.extensions.objectpool.8.0.11.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.extensions.webencoders\\8.0.11\\microsoft.extensions.webencoders.8.0.11.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.23.0\\microsoft.identitymodel.abstractions.8.23.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.19.2\\microsoft.identitymodel.jsonwebtokens.8.19.2.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.identitymodel.logging\\8.23.0\\microsoft.identitymodel.logging.8.23.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.23.0\\microsoft.identitymodel.tokens.8.23.0.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\microsoft.net.http.headers\\2.3.10\\microsoft.net.http.headers.2.3.10.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.19.2\\system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\system.security.cryptography.pkcs\\8.0.2\\system.security.cryptography.pkcs.8.0.2.nupkg.sha512",
+    "C:\\Users\\Jatin\\.nuget\\packages\\system.security.cryptography.xml\\8.0.5\\system.security.cryptography.xml.8.0.5.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'Microsoft.AspNetCore.WebUtilities' 2.3.10 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-6527-9fp8-r4x6",
+      "projectPath": "C:\\Users\\Jatin\\source\\repos\\UniqueHomes.Infrastructure\\UniqueHomes.Infrastructure.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Jatin\\source\\repos\\UniqueHomes.Infrastructure\\UniqueHomes.Infrastructure.csproj",
+      "libraryId": "Microsoft.AspNetCore.WebUtilities",
+      "targetGraphs": [
+        "net11.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+@UniqueHomes.API_HostAddress = http://localhost:5004
+
+GET {{UniqueHomes.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{UniqueHomes.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

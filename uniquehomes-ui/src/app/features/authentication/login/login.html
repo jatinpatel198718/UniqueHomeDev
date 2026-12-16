@@ -1,0 +1,55 @@
+<div class="container">
+
+  <div class="login-card">
+
+    <h2>Login</h2>
+
+    <form [formGroup]="loginForm"
+          (ngSubmit)="onSubmit()">
+
+      <div>
+
+        <label>userName</label>
+
+        <input type="text"
+               formControlName="userName">
+        <div *ngIf="submitted && loginForm.controls['userName'].errors?.['required']">
+          Username is required
+        </div>
+
+      </div>
+
+      <br>
+
+      <div>
+
+        <label>Password</label>
+
+        <input type="password"
+               formControlName="password">
+
+      </div>
+      <div class="text-danger"
+           *ngIf="submitted && loginForm.controls['password'].errors?.['required']">
+        Password is required
+      </div>
+
+      <br>
+
+      <button type="submit">
+
+        Login
+
+      </button>
+
+      <div style="color:red">
+
+        {{errorMessage}}
+
+      </div>
+
+    </form>
+
+  </div>
+
+</div>
