@@ -1,0 +1,10 @@
+services:
+  api:
+    image: uniquehomes-api:dev
+    ports:
+      - "5000:8080"
+
+  ui:
+    image: uniquehomes-ui:dev
+    ports:
+      - "4200:80"

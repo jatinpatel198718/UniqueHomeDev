@@ -1,6 +1,9 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
+    <File Path="docker-compose.dev.yml" />
+    <File Path="docker-compose.prod.yml" />
+    <File Path="docker-compose.stage.yml" />
   </Folder>
   <Project Path="uniquehomes-ui/" Type="Website" DisplayName="uniquehomes-ui">
     <BuildType Project="Debug" />

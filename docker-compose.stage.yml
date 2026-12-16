@@ -1,0 +1,10 @@
+services:
+  api:
+    image: uniquehomes-api:stage
+    ports:
+      - "5001:8080"
+
+  ui:
+    image: uniquehomes-ui:stage
+    ports:
+      - "4201:80"
