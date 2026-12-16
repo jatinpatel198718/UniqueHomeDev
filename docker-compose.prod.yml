@@ -1,0 +1,12 @@
+services:
+  api:
+    image: uniquehomes-api:prod
+    restart: always
+    ports:
+      - "8080:8080"
+
+  ui:
+    image: uniquehomes-ui:prod
+    restart: always
+    ports:
+      - "80:80"
